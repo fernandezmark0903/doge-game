@@ -1,0 +1,20 @@
+{
+  "__version__": "1.0.6",
+  "general": {
+    "designResolution": {
+      "width": 960,
+      "height": 540
+    }
+  },
+  "layer": [
+    {
+      "name": "sword",
+      "value": 1
+    },
+    {
+      "name": "character",
+      "value": 2
+    }
+  ],
+  "custom_joint_texture_layouts": []
+}
